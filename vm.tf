@@ -1,4 +1,4 @@
-
+#Hi
 resource "azurerm_linux_virtual_machine" "web_vm" {
   for_each            = var.instance
   name                = "${local.name_prefix}-${each.key}vm"
